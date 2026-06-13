@@ -1,0 +1,39 @@
+{
+  "name": "csmar-mcp-server",
+  "version": "1.2.0",
+  "description": "MCP server for CSMAR (China Stock Market & Accounting Research) database - access CSMAR data directly in Claude Code",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "setup": "node src/setup.js",
+    "test": "echo '{\"action\":\"check_availability\",\"params\":{}}' | python src/python_client.py --once",
+    "test:persistent": "python src/python_client.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "csmar",
+    "financial",
+    "data",
+    "china",
+    "stock",
+    "accounting",
+    "claude-code"
+  ],
+  "author": "小红书博主：人生在路上",
+  "license": "MIT",
+  "homepage": "<YOUR_GITHUB_REPO_URL>",
+  "bugs": {
+    "url": "<YOUR_GITHUB_REPO_URL>/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "<YOUR_GITHUB_REPO_URL>"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": ">=1.5.0 <2.0.0",
+    "zod": "^3.22.0"
+  }
+}
